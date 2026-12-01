@@ -1,0 +1,28 @@
+name: Check source branch
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  check-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ensure PR comes from an allowed branch
+        env:
+          HEAD_REF: ${{ github.head_ref }}
+        run: |
+          GREEN='\033[0;32m'
+          RED='\033[0;31m'
+          RESET='\033[0m'
+
+          case "$HEAD_REF" in
+            develop|release/*|hotfix/*)
+              echo -e "${GREEN} Source branch allowed: $HEAD_REF${RESET}"
+              ;;
+            *)
+              echo -e "${RED} PRs to main must come from develop, release/* or hotfix/* (got: $HEAD_REF)${RESET}"
+              echo "::error title=Invalid source branch::PRs to main must come from develop, release/* or hotfix/* (got: $HEAD_REF)"
+              exit 1
+              ;;
+          esac
