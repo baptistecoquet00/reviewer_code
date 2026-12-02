@@ -1,7 +1,9 @@
-package fr.esgi.cleancode.reviewercode.domain.metric;
+package fr.esgi.cleancode.reviewercode.metric.domain;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.CsvSource;
+
+import java.math.BigDecimal;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
