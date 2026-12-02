@@ -1,7 +1,8 @@
 package fr.esgi.cleancode.reviewercode.shared.domain;
 
-public class DomainConflictException extends RuntimeException {
-  public DomainConflictException(String message) {
-    super(message);
-  }
+public abstract class DomainConflictException extends DomainException {
+    protected DomainConflictException(String message) {
+        super(message);
+    }
 }
+

@@ -1,7 +1,9 @@
 package fr.esgi.cleancode.reviewercode.metric.domain;
 
-public class InvalidThresholdException extends RuntimeException {
-  public InvalidThresholdException(String message) {
-    super(message);
-  }
+import fr.esgi.cleancode.reviewercode.shared.domain.DomainValidationException;
+
+public class InvalidThresholdException extends DomainValidationException {
+    public InvalidThresholdException() {
+        super("Threshold must be strictly positive");
+    }
 }

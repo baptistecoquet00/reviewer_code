@@ -1,7 +1,9 @@
 package fr.esgi.cleancode.reviewercode.metric.domain;
 
-public class InvalidMeasureException extends RuntimeException {
-  public InvalidMeasureException(String message) {
-    super(message);
-  }
+import fr.esgi.cleancode.reviewercode.shared.domain.DomainValidationException;
+
+public class InvalidMeasureException extends DomainValidationException {
+    public InvalidMeasureException() {
+        super("Measured value must be positive or zero");
+    }
 }
