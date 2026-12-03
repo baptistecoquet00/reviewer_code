@@ -1,9 +1,12 @@
 package fr.esgi.cleancode.reviewercode.evaluation.application;
 
 import fr.esgi.cleancode.reviewercode.card.adapters.out.InMemoryCardRepositoryFake;
+import fr.esgi.cleancode.reviewercode.card.application.CurrentUserCards;
 import fr.esgi.cleancode.reviewercode.card.domain.Card;
 import fr.esgi.cleancode.reviewercode.card.domain.CardNotFoundException;
 import fr.esgi.cleancode.reviewercode.card.domain.ModulePath;
+import fr.esgi.cleancode.reviewercode.evaluation.domain.Conformity;
+import fr.esgi.cleancode.reviewercode.evaluation.domain.Evaluation;
 import fr.esgi.cleancode.reviewercode.metric.domain.InvalidMeasureException;
 import fr.esgi.cleancode.reviewercode.metric.domain.Metric;
 import fr.esgi.cleancode.reviewercode.metric.domain.Threshold;

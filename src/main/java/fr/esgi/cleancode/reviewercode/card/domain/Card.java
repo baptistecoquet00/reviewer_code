@@ -1,5 +1,7 @@
 package fr.esgi.cleancode.reviewercode.card.domain;
 
+import fr.esgi.cleancode.reviewercode.evaluation.domain.Evaluation;
+import fr.esgi.cleancode.reviewercode.metric.domain.MeasuredValue;
 import fr.esgi.cleancode.reviewercode.metric.domain.Metric;
 import fr.esgi.cleancode.reviewercode.metric.domain.Threshold;
 import fr.esgi.cleancode.reviewercode.user.domain.UserId;
@@ -98,6 +100,10 @@ public final class Card {
     @Override
     public int hashCode() {
         return id.hashCode();
+    }
+
+    public Evaluation evaluate(MeasuredValue measure) {
+        return Evaluation.of(metric, measure, threshold);
     }
 
     private static final class Builder {
