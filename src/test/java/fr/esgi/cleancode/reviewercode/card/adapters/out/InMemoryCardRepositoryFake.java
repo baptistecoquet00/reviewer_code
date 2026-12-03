@@ -1,4 +1,4 @@
-package fr.esgi.cleancode.reviewercode.card.adapters.in.out;
+package fr.esgi.cleancode.reviewercode.card.adapters.out;
 
 import fr.esgi.cleancode.reviewercode.card.domain.Card;
 import fr.esgi.cleancode.reviewercode.card.domain.CardId;
