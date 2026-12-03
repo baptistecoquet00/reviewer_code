@@ -1,6 +1,6 @@
 package fr.esgi.cleancode.reviewercode.card.application;
 
-import fr.esgi.cleancode.reviewercode.card.adapters.in.out.InMemoryCardRepositoryFake;
+import fr.esgi.cleancode.reviewercode.card.adapters.out.InMemoryCardRepositoryFake;
 import fr.esgi.cleancode.reviewercode.card.domain.Card;
 import fr.esgi.cleancode.reviewercode.card.domain.InvalidModulePathException;
 import fr.esgi.cleancode.reviewercode.card.domain.Level;
