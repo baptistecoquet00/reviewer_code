@@ -1,5 +1,8 @@
 package fr.esgi.cleancode.reviewercode.card.domain;
 
+import fr.esgi.cleancode.reviewercode.metric.domain.Metric;
+import fr.esgi.cleancode.reviewercode.metric.domain.Threshold;
+import fr.esgi.cleancode.reviewercode.user.domain.UserId;
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;

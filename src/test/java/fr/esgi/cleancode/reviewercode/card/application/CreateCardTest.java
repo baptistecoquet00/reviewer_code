@@ -1,5 +1,15 @@
 package fr.esgi.cleancode.reviewercode.card.application;
 
+import fr.esgi.cleancode.reviewercode.card.adapters.in.out.InMemoryCardRepositoryFake;
+import fr.esgi.cleancode.reviewercode.card.domain.Card;
+import fr.esgi.cleancode.reviewercode.card.domain.InvalidModulePathException;
+import fr.esgi.cleancode.reviewercode.card.domain.Level;
+import fr.esgi.cleancode.reviewercode.card.domain.Tag;
+import fr.esgi.cleancode.reviewercode.metric.domain.InvalidThresholdException;
+import fr.esgi.cleancode.reviewercode.metric.domain.Metric;
+import fr.esgi.cleancode.reviewercode.metric.domain.UnknownMetricException;
+import fr.esgi.cleancode.reviewercode.user.adapters.in.FixedCurrentUser;
+import fr.esgi.cleancode.reviewercode.user.domain.UserId;
 import org.junit.jupiter.api.Test;
 
 import java.math.BigDecimal;
