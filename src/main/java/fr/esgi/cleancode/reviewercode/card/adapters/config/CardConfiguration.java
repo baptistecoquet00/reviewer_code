@@ -1,6 +1,7 @@
 package fr.esgi.cleancode.reviewercode.card.adapters.config;
 
 import fr.esgi.cleancode.reviewercode.card.application.CreateCard;
+import fr.esgi.cleancode.reviewercode.card.application.ListCards;
 import fr.esgi.cleancode.reviewercode.card.domain.CardRepository;
 import fr.esgi.cleancode.reviewercode.user.domain.CurrentUserProvider;
 import org.springframework.context.annotation.Bean;
@@ -12,5 +13,10 @@ public class CardConfiguration {
     @Bean
     public CreateCard createCard(CardRepository cardRepository, CurrentUserProvider currentUserProvider) {
         return new CreateCard(cardRepository, currentUserProvider);
+    }
+
+    @Bean
+    public ListCards listCards(CardRepository cardRepository, CurrentUserProvider currentUserProvider) {
+        return new ListCards(cardRepository, currentUserProvider);
     }
 }
